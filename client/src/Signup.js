@@ -24,7 +24,7 @@ function Signup() {
   };
 
   return (
-    <div className="min-h-screen flex items-center justify-center bg-gradient-to-br from-indigo-600 via-purple-600 to-pink-500">
+    <div className="min-h-screen flex items-center justify-center bg-gradient-to-br from-emerald-400 via-green-500 to-teal-600">
       <div className="bg-white p-10 rounded-3xl shadow-2xl w-96">
 
         <h2 className="text-3xl font-bold text-center mb-8 text-gray-800">
